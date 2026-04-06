@@ -1,0 +1,189 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: grey;
+}
+
+/* CONTENEDOR (MARCO PRINCIPAL) */
+#contenedor {
+    width: 900px;
+    margin: 20px auto;
+    border: 3px solid black;
+
+    background-image: url("../img/heo.jpg");
+    background-size: cover;
+    background-position: center;
+}
+/* CABECERA */
+#cabecera {
+    border-bottom: 3px solid black;
+    background: white;
+}
+
+#cabecera img {
+    width: 100%;
+    height: 120px;
+}
+
+/* CONTENIDO */
+#contenido {
+    display: flex;
+    border-bottom: 3px solid black;
+}
+
+/* IZQUIERDA */
+#izquierda {
+    width: 70%;
+    padding: 10px;
+    border-right: 3px solid black;
+    background: white; 
+    text-align: center;
+}
+
+.img-central {
+    width: 200px;
+}
+
+#izquierda p {
+    font-size: 16px;
+    text-align: justify;
+}
+
+/* DERECHA */
+#derecha {
+    width: 30%;
+    background: green;
+    color: white;
+    text-align: center;
+}
+
+#derecha ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+#derecha li {
+    border-bottom: 3px solid black;
+}
+
+/* LINKS */
+#derecha a {
+    border-radius: 15px;
+    display: block;
+    padding: 10px;
+    color: white;
+    text-decoration: none;
+}
+
+/* EFECTO HOVER (como menú clásico) */
+#derecha a:hover {
+    background: #095c09;
+}
+
+/* IMAGEN LATERAL */
+.img-lateral {
+    width: 260px;
+    height: 160px;
+    background: white;
+}
+
+/* FOOTER */
+#pie {
+    text-align: center;
+    background-image: url("../img/kk.jpg");
+    background-size: cover;
+    background-position: center;
+    height: 400px;
+    position: relative;
+}
+
+/* ICONOS */
+.icono {
+    width: 40px;
+    margin: 5px;
+    filter: grayscale(100%);
+}
+
+/* COLOR AL PASAR */
+.icono:hover {
+    filter: grayscale(0%);
+}
+/* CARRO ABAJO */
+.carro1{
+    position: absolute;
+    bottom: 0px;
+    left: 140px;
+    width: 100px;
+    animation: moverDerecha 9s linear infinite;
+}
+
+.carro2{
+    position: absolute;
+    bottom: 40px; 
+    right: 140px;
+    width: 100px;
+    height: 70px;
+    animation: moverIzquierda 9s linear infinite;
+}
+.sol{
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    width: 100px;
+    animation: girarSol 9s linear infinite;
+}
+.nube1{
+    position: absolute;
+    top: 20px;
+    left: 10px;
+    width: 100px;
+    animation: nubeMover 9s linear infinite;
+}
+
+.nube2{
+    position: absolute;
+    top: 5px;
+    left: 0px;
+    width: 90px;
+    animation: nubeMover 9s linear infinite;
+    animation-delay: 1s;
+}
+/* ANIMACIONES */
+
+@keyframes moverDerecha{
+    from{
+        left: 0px;
+    }
+    to{
+        left: 750px;
+    }
+}
+
+@keyframes moverIzquierda{
+    from{
+        right: 0px;
+    }
+    to{
+        right: 750px;
+    }
+}
+
+@keyframes girarSol{
+    from{
+        transform: rotate(0deg);
+    }
+    to{
+        transform: rotate(360deg);
+    }
+}
+
+
+@keyframes nubeMover{
+    from{
+        left: 0px;
+    }
+    to{
+        left: 750px;
+    }
+}
